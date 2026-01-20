@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SW 2 Third Quarter</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffe4e6; 
+            padding: 40px;
+            max-width: 400px;
+            margin: auto;
+            border: 1px solid #f5c2c7; 
+            box-shadow: 0 0 10px #f5c2c7; 
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        h2 {
+            text-align: center;
+            color: #d88a8f; 
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #f5c2c7;
+            border-radius: 5px;
+            font-size: 16px;
+            background-color: #ffeef0; 
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #f8d7da; 
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ffe4e6; 
+        }
+
+        p {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        #average, #result {
+            font-weight: bold;
+            color: #d88a8f; 
+        }
+
+        .radio-group {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Seatwork 2 Third Quarter</h1>
+    <br>
+    <form>
+        <label>Are you done with online registration?</label>
+        <br>
+        <div class="radio-group">
+            <label>
+                <input type="radio" class="form-check-input" name="regis" id="regis" value="Yes">Yes
+            </label>
+            <label>
+                <input type="radio" class="form-check-input" name="regis" id="regis" value="No">No
+            </label>
+        </div>
+        <label>Do you have medical certificate for clearance to participate?</label>
+        <br>
+        <div class="radio-group">
+            <label>
+                <input type="radio" class="form-check-input" name="medcert" id="medcert" value="Yes">Yes
+            </label>
+            <label>
+                <input type="radio" class="form-check-input" name="medcert" id="medcert" value="No">No
+            </label>
+        </div>
+    </form>
+    
+    <form>
+        <label>What is your grade and section?</label>
+        <br>
+        <select id="grade">
+            <option value="">Grade Level</option>
+            <option value="g7">7</option>
+            <option value="g8">8</option>
+            <option value="g9">9</option>
+            <option value="g10">10</option>
+        </select>
+        <select id="section">
+            <option value="">Section</option>
+            <option value="Sapphire">Sapphire</option>
+            <option value="Emerald">Emerald</option>
+            <option value="Ruby">Ruby</option>
+        </select>
+        <br>
+        <button type="button" py-click="get_team">Sign Up!</button>
+    </form>
+    
+    <div class="test">
+        <h1 id="team_name"></h1>
+        <script type="py" src="main.py"></script>
+    </div>
+</body>
+<script type="py" src="main.py"></script>
+</html>
